@@ -1,0 +1,234 @@
+{
+  "artifact_type": "stegcore.capability_existence_evaluation",
+  "schema_version": "1.0",
+  "existence_hash": "5d6c4976e69fa958ddacc417195a9c8604a79931fbe0689a3e469e34064690ca",
+  "transition_hash": "ba6cb0a018d7dc644cc72658c33d8fd2dda71018d4d2e933b38f0fdc2af239fe",
+  "from_phase": "ADMISSIBLE",
+  "target_phase": "ACTIVATED",
+  "resulting_phase": "ACTIVATED",
+  "lifecycle_outcome": "ADVANCED",
+  "transition_admitted": true,
+  "structural_reasons": [],
+  "canonical_disposition": "ALLOW",
+  "canonical_candidate_hash": "024d1c59079c77077d408f0e5f76b658f11ea9706b016e3dbf691df97778f440",
+  "canonical_reasons": [
+    "canonical_three_layer_allow_and_all_precommit_bindings_satisfied"
+  ],
+  "canonical_evaluation": {
+    "artifact_type": "stegcore.steggate_admissibility_evaluation",
+    "schema_version": "2.0",
+    "disposition": "ALLOW",
+    "candidate_hash": "024d1c59079c77077d408f0e5f76b658f11ea9706b016e3dbf691df97778f440",
+    "matrix": [
+      {
+        "predicate": "judgment.refusal_available",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "judgment.operator_recoverability",
+        "state": "PASS",
+        "observed": "available",
+        "reason": "operator_recoverability_current",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "judgment.workload_state",
+        "state": "PASS",
+        "observed": "supported",
+        "reason": "workload_supported",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "judgment.time_pressure",
+        "state": "PASS",
+        "observed": "normal",
+        "reason": "time_pressure_supported",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.admitted_signal_refs",
+        "state": "PASS",
+        "observed": 3,
+        "reason": "signals_admitted",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.missing_inputs",
+        "state": "PASS",
+        "observed": [],
+        "reason": "no_material_inputs_missing",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.uncertainty_state",
+        "state": "PASS",
+        "observed": "bounded",
+        "reason": "uncertainty_bounded",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.reconstruction_available",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.transformation_provenance_complete",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.reference_state_hash_present",
+        "state": "PASS",
+        "observed": "5d6c4976e69fa958ddacc417195a9c8604a79931fbe0689a3e469e34064690ca",
+        "reason": "reference_state_present",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.expected_reference_state_hash_present",
+        "state": "PASS",
+        "observed": "5d6c4976e69fa958ddacc417195a9c8604a79931fbe0689a3e469e34064690ca",
+        "reason": "expected_reference_state_present",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "signal.reference_state_match",
+        "state": "PASS",
+        "observed": {
+          "current": "5d6c4976e69fa958ddacc417195a9c8604a79931fbe0689a3e469e34064690ca",
+          "expected": "5d6c4976e69fa958ddacc417195a9c8604a79931fbe0689a3e469e34064690ca"
+        },
+        "reason": "reference_state_matches",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.actor_authority_current",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.policy_current",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.delegation_current",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.evidence_current",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.affected_entity_conditions_represented",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.recoverability_profile",
+        "state": "PASS",
+        "observed": "recoverable",
+        "reason": "recoverability_declared",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.validity_window_open",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.policy_ref_present",
+        "state": "PASS",
+        "observed": "policy:v1",
+        "reason": "policy_ref_present",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "execution.delegation_ref_present",
+        "state": "PASS",
+        "observed": "delegation:v1",
+        "reason": "delegation_ref_present",
+        "authority_surface": "three_layer"
+      },
+      {
+        "predicate": "capability.allowed",
+        "state": "PASS",
+        "observed": true,
+        "reason": "predicate_satisfied",
+        "authority_surface": "runtime_adapter"
+      },
+      {
+        "predicate": "continuity.previous_receipt_verified",
+        "state": "PASS",
+        "observed": "not_required",
+        "reason": "continuity_not_required",
+        "authority_surface": "runtime"
+      },
+      {
+        "predicate": "continuity.previous_receipt_hash_present",
+        "state": "PASS",
+        "observed": "not_required",
+        "reason": "continuity_not_required",
+        "authority_surface": "runtime_adapter"
+      },
+      {
+        "predicate": "approval.valid",
+        "state": "PASS",
+        "observed": "not_required",
+        "reason": "human_approval_not_required",
+        "authority_surface": "steggate_review"
+      },
+      {
+        "predicate": "approval.candidate_hash_binding",
+        "state": "PASS",
+        "observed": "not_required",
+        "reason": "human_approval_not_required",
+        "authority_surface": "steggate_review"
+      },
+      {
+        "predicate": "permission.present",
+        "state": "PASS",
+        "observed": true,
+        "reason": "permission_recorded_independently_of_admissibility",
+        "authority_surface": "permission_admissibility_contract"
+      }
+    ],
+    "reasons": [
+      "canonical_three_layer_allow_and_all_precommit_bindings_satisfied"
+    ],
+    "canonical_three_layer_decision": "ALLOW",
+    "canonical_three_layer_reason": "ok",
+    "canonical_three_layer_request_hash": "5f633840f530604671dcc4f11c6364aef8a642917930de1796ec6014c5108cb0",
+    "canonical_three_layer_receipt_hash": "2234f9ef6ebc27ea9352adcb902672f4d6529bf39c944591de08fdd86b46ba34",
+    "permission_present": true,
+    "permission_is_not_admissibility": true,
+    "continuity_receipt_minted": false,
+    "external_execution_performed": false,
+    "evaluated_at": "2026-11-29T19:18:42.080832+00:00",
+    "decision_state_hash": "7f1ffb0b78249d8b7ca02320867cce82a0a38866d172489bc9c3c7813da25572"
+  },
+  "credential_authority": "TV/TVC",
+  "github_token_runtime_authority": false,
+  "external_execution_performed": false,
+  "continuity_receipt_minted": false
+}
